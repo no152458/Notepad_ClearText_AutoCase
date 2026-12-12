@@ -1,0 +1,1 @@
+# Notepad_ClearText_AutoCase
